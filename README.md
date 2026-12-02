@@ -83,4 +83,4 @@ Open **Settings → Models → Download Ergo 1.0**. The app downloads the MXFP4 
 
 ## License
 
-NIT
+MIT
