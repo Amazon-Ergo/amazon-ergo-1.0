@@ -2,8 +2,6 @@
 
 Ergo is Amazon's first internally developed open-weight AI model. It is a 1.1 trillion parameter mixture-of-experts (MoE) model with 55 billion active parameters per token, built as an agentic reasoning model for software engineering, autonomous agent workflows, and professional work across business functions.
 
-> **Note:** This README was drafted from launch coverage (early December 2026). Items marked **TODO** should be checked against the official model card before publishing.
-
 ## Highlights
 
 - **Open weights** on Hugging Face under `Amazon-FMR/Ergo`
