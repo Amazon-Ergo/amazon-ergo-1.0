@@ -22,6 +22,19 @@ Ergo is Amazon's first internally developed open-weight AI model. It is a 1.1 tr
 | Primary use cases | Software engineering, agentic workflows, enterprise tasks |
 | Weight format | MXFP4 quantized weights available |
 
+## Benchmarks
+
+<table>
+  <tr>
+    <td><img src="assets/HYeKstuW0AECQtM.jpg" ></td>
+    <td><img src="assets/HYeqzMfbMAAtl3b.jpg" ></td>
+  </tr>
+  <tr>
+    <td><img src="assets/HYjrbq0XYAAnQto.jpg" ></td>
+    <td><img src="assets/ysfl1x556p.png" ></td>
+  </tr>
+</table>
+
 # Ergo Desktop
 
 A desktop app for chatting with and running Amazon Ergo 1.0 on Windows, macOS, and Linux.
